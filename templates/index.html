@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chatbot Sederhana - Flask</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background: #f6f8fa
+        }
+
+        .chatbox {
+            width: 100%;
+            max-width: 720px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+            padding: 20px
+        }
+
+        .messages {
+            height: 60vh;
+            overflow: auto;
+            border: 1px solid #eee;
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        .msg {
+            margin: 8px 0
+        }
+
+        .user {
+            text-align: right
+        }
+
+        .bot {
+            text-align: left
+        }
+
+        .bubble {
+            display: inline-block;
+            padding: 10px 14px;
+            border-radius: 12px;
+            max-width: 75%
+        }
+
+        .user .bubble {
+            background: #0b93f6;
+            color: white
+        }
+
+        .bot .bubble {
+            background: #efefef
+        }
+
+        form {
+            display: flex;
+            margin-top: 12px
+        }
+
+        input[type=text] {
+            flex: 1;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ddd
+        }
+
+        button {
+            margin-left: 8px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: none;
+            background: #2b8aef;
+            color: white
+        }
+    </style>
+</head>
+
+<body>
+    <div class="chatbox">
+        <h2>Chatbot Sederhana</h2>
+        <div class="messages" id="messages"></div>
+
+        <form id="chat-form">
+            <input id="message-input" type="text" placeholder="Tulis pesan..." autocomplete="off" />
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+
+    <script src="/static/main.js"></script>
+</body>
+
+</html>
